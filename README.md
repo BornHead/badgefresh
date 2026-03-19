@@ -4,34 +4,42 @@
 
 ## Why
 
-Small developer tools spread well when they solve one annoying problem clearly. This repo is positioned as a lightweight, star-friendly utility with room for fast iteration.
+A broken badge is a tiny detail that makes an open-source repo feel abandoned immediately.
 
-## Planned features
+`badgefresh` scans a README for badge/image links, fetches them, and tells you which ones look broken or suspicious.
 
-- Parse common badge patterns
-- Detect broken badge targets
-- Suggest updated badge URLs
+## Usage
 
-## Status
+```bash
+python3 main.py README.md
+```
 
-Initial public draft generated at 2026-03-19 07:21 UTC.
+## Example output
+
+```text
+found_badges: 3
+broken: 1
+suspicious: 1
+- broken: https://img.shields.io/badge/demo-missing-red
+- suspicious: https://github.com/old-owner/old-repo/actions/workflows/ci.yml/badge.svg
+```
 
 ## 한국어
 
-**BadgeFresh**는 README 배지가 오래되었거나 깨졌는지, 옛 repo 경로를 가리키는지 점검합니다.
+**BadgeFresh**는 README 안의 배지 링크를 검사해서 깨졌거나 오래된 경로를 가리키는 항목을 알려주는 도구입니다.
 
-### 주요 기능
+### 사용법
 
-- 일반적인 배지 패턴 파싱
-- 깨진 배지 대상 감지
-- 업데이트된 배지 URL 제안
+```bash
+python3 main.py README.md
+```
 
 ## 中文
 
-**BadgeFresh** 是一个检查 README 徽章是否过时、失效或仍指向旧仓库路径。
+**BadgeFresh** 会扫描 README 中的徽章链接，并标记失效或可疑的旧仓库路径。
 
-### 主要功能
+### 用法
 
-- 解析常见徽章模式
-- 检测失效徽章目标
-- 建议更新后的徽章 URL
+```bash
+python3 main.py README.md
+```
