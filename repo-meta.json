@@ -1,0 +1,7 @@
+{
+  "slug": "badgefresh",
+  "name": "BadgeFresh",
+  "tagline": "Check whether README badges are stale, broken, or pointing at old repo paths.",
+  "stack": "python",
+  "generated_at": "2026-03-19 07:21 UTC"
+}
